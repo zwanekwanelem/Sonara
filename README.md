@@ -1,18 +1,18 @@
-# SONORA 0.1.2
+# SONARA 0.2
 
-A personal, album-first music library.
+SONARA is an offline-first, album-centred personal music library.
 
-## What's new
-- Pure-black interface with white typography and a user-selectable accent colour.
-- Artwork-aware player tint and waveform-style seek display.
-- Small artwork thumbnails beside individual tracks.
-- Embedded cover-art extraction for common MP3/ID3, M4A/MP4 and FLAC metadata.
-- Folder scanning with a song-selection step before import.
-- Multiple individual-file import remains available.
-- Metadata remains optional and editable after import.
+## 0.2 visual update
+- Refreshed monochrome SONARA header and BEYOND THE SOUND. tagline.
+- New homepage with Playlists, Collections, Albums and Artists sections.
+- Persistent bottom navigation for Home, Library, Rotations and Playlists.
+- Expanded accent palette to the twelve agreed presets, plus custom HEX selection.
+- Existing album, artist, folder, import, playback, artwork and rotation flows retained.
 
-## Updating
-Replace `index.html`, `app.js`, `style.css`, `manifest.json`, and `sw.js` in the repository root and commit. Keep the existing repository and browser storage.
+## Storage compatibility
+The existing IndexedDB database name and version are unchanged: `sonora-db`, version `1`. Existing local library data remains in the same browser profile. Do not clear browser storage when updating. Keep original audio files as backups.
 
-## Local data
-SONORA continues using IndexedDB database `sonora-db`, version `1`. Browser data clearing can erase the local library. Keep original audio files as backups.
+## Current scope note
+The Playlists destination is present as a planned feature surface; playlist creation and management are not implemented in this build yet. Favorites and listening-history collections are also visual entry points pending their underlying data features.
+
+Open `index.html` in a modern browser, or serve the folder over HTTPS/localhost for installable PWA and service-worker behaviour.
