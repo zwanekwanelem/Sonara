@@ -1,21 +1,17 @@
-SONORA — FOUNDATION 0.1
+SONORA 0.1.2
+Your music, your way.
 
-A mobile-first, installable web-app prototype for an album-centred personal music library.
+This update refines the interface with a pure-black foundation, white typography and a selectable accent colour. Album artwork remains unchanged. The expanded player uses colours sampled from the current track or album artwork and includes an artwork-coloured waveform-style seek display.
 
-WHAT WORKS
-- Mobile-first home, library, album detail, rotations and settings screens.
-- Import multiple local audio files into an album.
-- Store audio blobs, album data and rotations in IndexedDB on the device/browser.
-- Play imported audio, play albums and play a rotation's tracks in album order.
-- Filter library by R&B, Hip-Hop and Beyond.
-- Optional album artwork on import.
+IMPORTING
+- Import individual audio files (multiple selection is supported).
+- Choose a folder to scan its supported audio files and subfolders, then select which tracks to import.
+- Artist, album, category and artwork are optional. A selected audio file is enough to import.
+- Track details and artwork can be edited later.
+- Embedded artwork extraction is supported for common ID3/MP3, MP4/M4A and FLAC picture metadata when present and readable.
 
-HOW TO RUN
-The easiest route is to host this folder on a static HTTPS host (for example, a GitHub Pages site or another static host), then open the site in Chrome on Android and use Chrome menu > Add to Home screen / Install app.
+DATA
+The existing IndexedDB database name and version are unchanged (sonora-db, version 1). Imported tracks, albums and rotations remain stored locally in the browser. Do not clear browser storage when updating. Keep original music files as a backup.
 
-IMPORTANT
-- This is a PWA prototype, not a signed native Android APK.
-- Local audio is copied into browser storage. Browser storage can be cleared by Android/Chrome; back-up/export is not implemented yet.
-- Audio codec support depends on the Android browser/device.
-- Artwork editing, individual track artwork, metadata editing after import, robust backup/restore, file re-linking and native SD-card folder scanning are not implemented yet.
-- Offline shell caching is included, but offline audio depends on the imported IndexedDB records remaining available.
+PUBLISHING
+Replace index.html, app.js, style.css, manifest.json and sw.js in the repository root, then commit the changes. GitHub Pages will publish the update.

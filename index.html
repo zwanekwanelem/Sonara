@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#101012">
+<meta name="theme-color" content="#000000">
 <meta name="description" content="A personal, album-first music library.">
 <link rel="manifest" href="manifest.json">
 <title>SONORA — Your music, your way</title>
@@ -25,7 +25,7 @@
     <button class="nav-item" data-page="rotations"><span>◷</span>Rotations</button>
     <button class="nav-item" data-page="settings"><span>⚙</span>Settings</button>
   </nav>
-  <div class="drawer-foot">SONORA · VERSION 0.1.1</div>
+  <div class="drawer-foot">SONORA · VERSION 0.1.2</div>
 </aside>
 <main id="main">
 <section class="page active" id="homePage">
@@ -48,7 +48,7 @@
 </section>
 <section class="page" id="rotationsPage"><div class="page-head"><div><div class="eyebrow">ALBUM ENVIRONMENTS</div><h1>Rotations</h1></div><button class="primary-btn small" id="newRotation">＋ Create</button></div><p class="page-intro">Collections of albums that belong together. Not playlists — each album keeps its own identity.</p><div id="rotationList" class="rotation-list"></div></section>
 <section class="page" id="albumPage"><button class="back-btn" data-go="library">← Library</button><div id="albumDetail"></div></section>
-<section class="page" id="settingsPage"><button class="back-btn" data-go="home">← Back</button><div class="eyebrow">PREFERENCES</div><h1>Settings</h1><div class="settings-card"><b>Your library lives on this device</b><p>Imported audio and library details are stored locally in this browser. Clearing browser data may erase them. Keep your original music files as a backup.</p></div><div class="settings-card"><b>Importing music</b><p>Select individual audio files or an entire folder. Artist, album, category and artwork are optional and can be edited later from track details.</p></div><div class="settings-card"><b>About this build</b><p>SONORA · Foundation 0.1.1<br>Android-first personal music library.</p></div></section>
+<section class="page" id="settingsPage"><button class="back-btn" data-go="home">← Back</button><div class="eyebrow">PREFERENCES</div><h1>Settings</h1><div class="settings-card"><b>Your library lives on this device</b><p>Imported audio and library details are stored locally in this browser. Clearing browser data may erase them. Keep your original music files as a backup.</p></div><div class="settings-card accent-settings"><b>Interface accent</b><p>Choose the colour used for active navigation, selections and highlights. Album artwork stays unchanged.</p><div class="accent-options" id="settingsAccentOptions"><button class="accent-choice" data-accent="#A855F7" aria-label="Purple" style="--swatch:#A855F7"></button><button class="accent-choice" data-accent="#3B82F6" aria-label="Blue" style="--swatch:#3B82F6"></button><button class="accent-choice" data-accent="#FFFFFF" aria-label="White" style="--swatch:#FFFFFF"></button><button class="accent-choice" data-accent="#EF4444" aria-label="Red" style="--swatch:#EF4444"></button><button class="accent-choice" data-accent="#22C55E" aria-label="Green" style="--swatch:#22C55E"></button><button class="accent-choice" data-accent="#F97316" aria-label="Orange" style="--swatch:#F97316"></button><button class="accent-choice" data-accent="#EC4899" aria-label="Pink" style="--swatch:#EC4899"></button><button class="accent-choice" data-accent="#06B6D4" aria-label="Cyan" style="--swatch:#06B6D4"></button><label class="custom-accent" title="Choose a custom colour"><input type="color" id="customAccent" value="#A855F7"><span>Custom</span></label></div></div><div class="settings-card"><b>Importing music</b><p>Select multiple audio files or scan a folder and choose which songs to import. Artist, album, category and artwork are optional and can be edited later from track details.</p></div><div class="settings-card"><b>About this build</b><p>SONORA · 0.1.2<br>Android-first personal music library.</p></div></section>
 </main>
 <footer class="mini-player hidden" id="player">
   <div class="mini-progress"><span id="miniProgress"></span></div>
@@ -76,12 +76,14 @@
   <div id="importStatus" class="status" aria-live="polite"></div>
 </div></div>
 
+<div class="modal hidden" id="folderSelectModal"><div class="modal-panel"><div class="modal-head"><div><div class="eyebrow">FOLDER SCAN</div><h2>Select songs</h2></div><button class="icon-btn" data-close="folderSelectModal">✕</button></div><p class="muted" id="folderScanSummary">Choose the songs you want to add.</p><div class="selection-tools"><button class="text-btn" id="selectAllSongs">Select all</button><span id="selectedSongCount">0 selected</span></div><div class="folder-song-list" id="folderSongList"></div><div class="modal-actions"><button class="secondary-btn" data-close="folderSelectModal">Cancel</button><button class="primary-btn" id="importSelectedSongs">Import selected</button></div><div id="folderImportStatus" class="status" aria-live="polite"></div></div></div>
 <div class="modal hidden" id="trackModal"><div class="modal-panel">
   <div class="modal-head"><div><div class="eyebrow">YOUR MUSIC</div><h2>Edit track details</h2></div><button class="icon-btn" data-close="trackModal">✕</button></div>
   <label class="field-label" for="editTitle">Song title</label><input id="editTitle" placeholder="Song title">
   <label class="field-label" for="editArtist">Artist</label><input id="editArtist" placeholder="Add artist">
   <label class="field-label" for="editAlbum">Album</label><input id="editAlbum" placeholder="Add album">
   <label class="field-label" for="editCategory">Category</label><select id="editCategory"><option value="">Uncategorised</option><option>R&B</option><option>Hip-Hop</option><option>Beyond</option></select>
+  <label class="field-label" for="editTrackArt">Track artwork</label><input id="editTrackArt" type="file" accept="image/*">
   <div class="modal-actions"><button class="secondary-btn" data-close="trackModal">Cancel</button><button class="primary-btn" id="saveTrackDetails">Save details</button></div>
   <div id="trackStatus" class="status"></div>
 </div></div>
@@ -91,13 +93,14 @@
     <div class="full-player-head"><button class="icon-btn" id="closePlayer" aria-label="Close player">⌄</button><span>NOW PLAYING</span><button class="icon-btn" id="playerMore" aria-label="Edit current track">···</button></div>
     <div class="player-artwork" id="largeArt">♫</div>
     <div class="full-track-meta"><h2 id="fullTitle">Nothing playing</h2><p id="fullArtist">Choose something from your library</p></div>
-    <div class="seek-area"><input type="range" id="seekBar" min="0" max="1000" value="0"><div class="time-row"><span id="currentTime">0:00</span><span id="duration">0:00</span></div></div>
+    <div class="seek-area"><div class="waveform" id="waveform" aria-label="Playback progress"></div><input type="range" id="seekBar" min="0" max="1000" value="0" aria-label="Seek through track"><div class="time-row"><span id="currentTime">0:00</span><span id="duration">0:00</span></div></div>
     <div class="full-controls"><button id="previousTrack" aria-label="Previous track">|◀</button><button class="main-play" id="fullPlayPause" aria-label="Play or pause">▶</button><button id="fullNextTrack" aria-label="Next track">▶|</button></div>
     <div class="queue-label">UP NEXT <span id="queueCount"></span></div><div id="queuePreview" class="queue-preview"></div>
   </div>
 </div>
 
 <div class="modal hidden" id="rotationModal"><div class="modal-panel"><div class="modal-head"><div><div class="eyebrow">MAKE A LISTENING SPACE</div><h2>New rotation</h2></div><button class="icon-btn" data-close="rotationModal">✕</button></div><label class="field-label" for="rotationName">Rotation name</label><input id="rotationName" placeholder="e.g. Late Night R&B"><label class="field-label">Choose albums</label><div id="rotationChoices" class="choice-list"></div><div class="modal-actions"><button class="secondary-btn" data-close="rotationModal">Cancel</button><button class="primary-btn" id="saveRotation">Create rotation</button></div><div id="rotationStatus" class="status"></div></div></div>
+<div class="modal hidden" id="accentSetupModal"><div class="modal-panel accent-setup"><div class="eyebrow">MAKE SONORA YOURS</div><h2>Choose your accent</h2><p class="muted">Your interface stays black and white. Choose the colour used for active navigation and highlights. You can change it any time in Settings.</p><div class="accent-options" id="setupAccentOptions"><button class="accent-choice selected" data-accent="#A855F7" aria-label="Purple" style="--swatch:#A855F7"></button><button class="accent-choice" data-accent="#3B82F6" aria-label="Blue" style="--swatch:#3B82F6"></button><button class="accent-choice" data-accent="#FFFFFF" aria-label="White" style="--swatch:#FFFFFF"></button><button class="accent-choice" data-accent="#EF4444" aria-label="Red" style="--swatch:#EF4444"></button><button class="accent-choice" data-accent="#22C55E" aria-label="Green" style="--swatch:#22C55E"></button><button class="accent-choice" data-accent="#F97316" aria-label="Orange" style="--swatch:#F97316"></button><button class="accent-choice" data-accent="#EC4899" aria-label="Pink" style="--swatch:#EC4899"></button><button class="accent-choice" data-accent="#06B6D4" aria-label="Cyan" style="--swatch:#06B6D4"></button><label class="custom-accent"><input type="color" id="setupCustomAccent" value="#A855F7"><span>Custom</span></label></div><button class="primary-btn" id="saveAccentSetup">Continue</button></div></div>
 <div class="toast" id="toast" role="status"></div>
 <audio id="audio" preload="metadata"></audio>
 <script src="app.js"></script>
