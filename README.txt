@@ -1,11 +1,9 @@
-SONARA 0.2
+SONARA 0.2.1
 
-Offline-first, album-centred personal music library.
+Clean package of the SONARA 0.2 homepage update. Open index.html in a modern browser or serve this folder over HTTPS/localhost for installable PWA behaviour.
 
-This update introduces the SONARA / BEYOND THE SOUND. identity, refreshed homepage, four-item bottom navigation, and twelve accent presets plus a custom HEX picker. Existing album, artist, folder, import, playback, artwork and rotation functionality has been retained.
+The package includes the black interface, SONARA branding, bottom navigation, library search, account/settings access, 12 accent presets and the existing local music library/player functionality.
 
-IMPORTANT STORAGE NOTE: The existing IndexedDB database name and version are unchanged (sonora-db, version 1). Existing imported tracks, albums and rotations remain stored locally in the browser profile. Do not clear browser storage when updating. Keep original music files as backups.
+Storage compatibility: IndexedDB remains sonora-db version 1. Do not clear browser storage when updating if you want to preserve the library on this device.
 
-Playlists navigation is present as a planned feature surface; playlist creation is not yet implemented. Favorites and listening-history collections are visual entry points pending their underlying data features.
-
-Open index.html in a modern browser. For installable PWA and service-worker behaviour, serve over HTTPS or localhost.
+Playlist creation is not implemented yet; the Playlists page is currently a placeholder.

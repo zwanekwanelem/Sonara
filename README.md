@@ -1,6 +1,12 @@
-# SONARA 0.2
+# SONARA 0.2.1
 
 SONARA is an offline-first, album-centred personal music library.
+
+## 0.2.1 clean package update
+- Removed the nested 0.1 foundation ZIP to prevent opening the wrong build.
+- Removed the legacy slide-out navigation; the four-item bottom navigation is the primary navigation.
+- Added header search for albums, artists and tracks already in the local library.
+- Changed the top-right control to an account/settings icon.
 
 ## 0.2 visual update
 - Refreshed monochrome SONARA header and BEYOND THE SOUND. tagline.

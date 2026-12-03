@@ -52,3 +52,17 @@ main{padding:24px 21px 30px}
 #homePage .empty-card{margin-top:10px}
 @media(min-width:600px){main{padding:30px 32px}.rail-album,.rail-cover{width:145px}.rail-album{flex-basis:145px}.collection-tiles{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:370px){main{padding-left:16px;padding-right:16px}.topbar{padding:0 17px}.rail-album,.rail-cover{width:112px}.rail-album{flex-basis:112px}.rail-cover{width:112px}}
+
+/* SONARA 0.2.1 — clean header actions and library search */
+.header-actions{display:flex;align-items:center;gap:8px}
+.header-actions .icon-btn{width:38px;height:38px;display:grid;place-items:center;border:0;border-radius:50%;color:#d5d5d5}
+.header-actions .icon-btn:active{background:#171717}
+.header-actions svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.search-panel{padding-bottom:22px}
+.search-panel input[type=search]{margin:8px 0 12px;background:#111;border-color:#292929}
+.search-results{display:grid;gap:2px;max-height:55dvh;overflow:auto}
+.search-result{display:flex;align-items:center;gap:12px;width:100%;padding:9px 2px;text-align:left;border:0;border-bottom:1px solid #1c1c1c;background:transparent;color:var(--text)}
+.search-result-art{width:43px;height:43px;flex:0 0 43px;display:grid;place-items:center;overflow:hidden;border-radius:6px;background:#111;color:#777}
+.search-result-art img{width:100%;height:100%;object-fit:cover}
+.search-result b,.search-result small{display:block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.search-result b{font-size:12px}.search-result small{font-size:10px;color:var(--muted);margin-top:4px}

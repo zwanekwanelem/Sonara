@@ -11,8 +11,7 @@
 </head>
 <body>
 <div class="app-shell">
-<header class="topbar"><div class="brand"><div class="brand-name">SONARA</div><div class="brand-sub">BEYOND THE SOUND.</div></div><div class="header-actions"><button class="icon-btn" id="settingsBtn" aria-label="Settings">⚙</button></div></header>
-<div class="drawer-backdrop" id="drawerBackdrop"></div><aside class="sidebar" id="sidebar" aria-label="Main navigation"><div class="drawer-head"><div><b>SONARA</b><small>Beyond the Sound.</small></div><button class="icon-btn" id="closeDrawer" aria-label="Close navigation">✕</button></div><nav class="side-nav"><button class="nav-item active" data-page="home">⌂ Home</button><button class="nav-item" data-page="library">▦ Library</button><button class="nav-item" data-page="rotations">◷ Rotations</button><button class="nav-item" data-page="playlists">♫ Playlists</button></nav><div class="drawer-foot">SONARA · VERSION 0.2</div></aside>
+<header class="topbar"><div class="brand"><div class="brand-name">SONARA</div><div class="brand-sub">BEYOND THE SOUND.</div></div><div class="header-actions"><button class="icon-btn" id="searchBtn" aria-label="Search your music"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg></button><button class="icon-btn" id="settingsBtn" aria-label="Account and settings"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"></circle><path d="M4.8 20c.8-3.4 3.4-5.2 7.2-5.2s6.4 1.8 7.2 5.2"></path></svg></button></div></header>
 <main id="main">
 <section class="page active" id="homePage">
 <div class="home-intro"><div class="eyebrow">YOUR PERSONAL MUSIC SPACE</div><h1>Welcome back.</h1><p id="welcomeCount">Your music, gathered in one place.</p></div>
@@ -47,6 +46,7 @@
 </footer>
 </div>
 
+<div class="modal hidden" id="searchModal"><div class="modal-panel search-panel"><div class="modal-head"><div><div class="eyebrow">YOUR MUSIC</div><h2>Search</h2></div><button class="icon-btn" data-close="searchModal" aria-label="Close search">✕</button></div><input id="librarySearch" type="search" placeholder="Search albums, artists and tracks" autocomplete="off"><div id="searchResults" class="search-results"><p class="muted">Search your personal library.</p></div></div></div>
 <div class="modal hidden" id="importModal"><div class="modal-panel">
   <div class="modal-head"><div><div class="eyebrow">ADD TO YOUR COLLECTION</div><h2>Import music</h2></div><button class="icon-btn" data-close="importModal">✕</button></div>
   <p class="muted">Choose audio files or a folder. A selected audio file is all SONARA needs — details can be added later.</p>
