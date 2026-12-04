@@ -1,4 +1,4 @@
-# SONARA 0.2.4
+# SONARA 0.2.4.1
 
 SONARA is an offline-first, album-centred personal music library.
 
@@ -35,7 +35,7 @@ The IndexedDB database name remains `sonora-db`, with schema version 2. Existing
 Open `index.html` in a modern browser, or serve the folder over HTTPS/localhost for installable PWA and service-worker behaviour.
 
 
-## 0.2.4 — Player and listening controls
+## 0.2.4.1 — Player and listening controls
 - Reworks the expanded player around album artwork, a thin seek bar and five playback controls.
 - Adds persistent repeat modes: Off, Repeat All and Repeat Current Track. The selected mode is saved locally until changed.
 - Adds shuffle of upcoming tracks while keeping the current track in place; favourited tracks receive a higher chance of appearing earlier. Turning shuffle off restores the normal queue order.
@@ -43,6 +43,15 @@ Open `index.html` in a modern browser, or serve the folder over HTTPS/localhost 
 - Adds a minimal artwork-tinted mini-player with Previous, Play/Pause, Next and Queue controls, without a progress bar.
 - Adds a persistent Favourites collection; the player heart adds or removes the current track.
 - Indicates the currently playing track in track lists using the selected SONARA accent.
+
+### 0.2.4.1 refinements
+- Enlarges the expanded-player playback controls, simplifies the favourite heart and places the repeat-one numeral inside the repeat icon.
+- Makes the queue occupy the artwork area, keeping track details, seek bar and controls in place; adds a queue options menu.
+- Closes track and album context menus when the user taps outside them.
+- Adds album context actions: Play next, Add to queue, Add to playlist (currently the Favourites playlist), album favourites, Change artwork and View details.
+- Album favourites are stored on album records and shown separately from favourite tracks. Album artwork changes update the album-level artwork; tracks with their own embedded artwork continue to display that track artwork.
+- Uses one back-arrow design and returns through the previous in-app page history.
+- Removes comma-style separators from track and queue metadata; album and artist details use a quiet middle-dot separator.
 
 ## Data compatibility
 - Keeps the IndexedDB database name `sonora-db` and schema version 2 from 0.2.3.
