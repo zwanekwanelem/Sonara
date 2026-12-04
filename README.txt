@@ -1,9 +1,7 @@
-SONARA 0.2.2 — STABILITY UPDATE
+SONARA 0.2.3 — LIBRARY AND NAVIGATION UPDATE
 
-This build reduces memory pressure during imports and library browsing, adds safer sequential imports, and supports connecting a music folder for rescanning.
+Library categories: Tracks, Albums, Artists, Genres and Folders. The Library three-dot menu opens Add music, with Choose tracks and Choose folder actions. Bottom navigation order: Home, Library, Playlists, Rotations.
 
-The IndexedDB database name remains sonora-db. Its version advances to 2 to add saved folder access and migrate older track data to Blob storage. Existing albums and tracks are retained. Do not clear browser storage when updating.
+The SONARA header appears on the four primary pages and is hidden on subpages. Existing IndexedDB storage, sequential imports, folder scanning, artwork, track editing, playback, rotations and accent settings are retained. Individual tracks can be imported without metadata; details can be edited later.
 
-For automatic folder rescanning, open SONARA from its HTTPS website in Chrome and choose a music folder once. Chrome may request folder permission again after a browser restart. A browser app cannot silently scan the entire phone.
-
-Open index.html in a modern browser, or serve this folder over HTTPS/localhost for installable PWA behaviour. Playlist creation is not implemented yet; the Playlists page is still a placeholder.
+Do not clear browser storage when updating. The IndexedDB database remains sonora-db, schema version 2. Keep original audio files as backups.
