@@ -1,15 +1,15 @@
-# SONARA 0.2.4.2
+# SONARA 0.2.4.3
 
-SONARA is an offline-first, album-centred personal music library.
+## 0.2.4.3 patch
+- Removed implicit comma separators from generated HTML collections across Home, Library, playlists, rotations, and track/album lists.
+- Kept album tiles in a consistent two-column grid on phones.
+- Stabilised the artist library grid so artist tiles occupy predictable grid cells.
+- Updated artist pages to use a Facebook-style cover/profile layout, with the circular profile image overlapping the lower-left edge of the cover.
+- Preserved the existing artist cover and profile photo editing controls.
+- Kept the existing navigation icons, player, queue, and playback behaviour.
+- Kept IndexedDB database name `sonora-db` and schema version 2 for existing library compatibility.
 
-## 0.2.4.2 patch
-- Expanded the queue to fill the full upper player region, removing the artwork-shaped border.
-- Kept the existing player controls, queue behaviour, and navigation history from 0.2.4.1.
-- Removed album-tile overflow menus; album options are available on the opened album page.
-- Kept albums in a clean two-column square-art grid and simplified album metadata separators.
-- Reworked Artists into circular artist tiles and profile/discography pages with editable profile and cover images.
-- Added a personal Top 10 based on saved track play counts, while keeping the full catalogue available.
-- Refreshed the Playlists navigation icon.
+## Installation
+Replace the deployed app files with the contents of `Sonara-main`. Do not clear browser storage or site data; your music library is stored locally in IndexedDB.
 
-## Storage compatibility
-This patch keeps IndexedDB database `sonora-db` at schema version 2. Track play counts are added to existing track records. Artist profile and cover images are stored in this browser's localStorage. Do not clear browser site data when updating.
+This patch has been checked for JavaScript syntax, HTML parsing, and ZIP integrity. Live Android playback and visual testing still need to be performed on-device.
