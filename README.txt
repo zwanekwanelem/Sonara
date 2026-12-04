@@ -1,9 +1,9 @@
-SONARA 0.2.1
+SONARA 0.2.2 — STABILITY UPDATE
 
-Clean package of the SONARA 0.2 homepage update. Open index.html in a modern browser or serve this folder over HTTPS/localhost for installable PWA behaviour.
+This build reduces memory pressure during imports and library browsing, adds safer sequential imports, and supports connecting a music folder for rescanning.
 
-The package includes the black interface, SONARA branding, bottom navigation, library search, account/settings access, 12 accent presets and the existing local music library/player functionality.
+The IndexedDB database name remains sonora-db. Its version advances to 2 to add saved folder access and migrate older track data to Blob storage. Existing albums and tracks are retained. Do not clear browser storage when updating.
 
-Storage compatibility: IndexedDB remains sonora-db version 1. Do not clear browser storage when updating if you want to preserve the library on this device.
+For automatic folder rescanning, open SONARA from its HTTPS website in Chrome and choose a music folder once. Chrome may request folder permission again after a browser restart. A browser app cannot silently scan the entire phone.
 
-Playlist creation is not implemented yet; the Playlists page is currently a placeholder.
+Open index.html in a modern browser, or serve this folder over HTTPS/localhost for installable PWA behaviour. Playlist creation is not implemented yet; the Playlists page is still a placeholder.
