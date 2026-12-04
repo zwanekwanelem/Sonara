@@ -1,4 +1,4 @@
-# SONARA 0.2.3
+# SONARA 0.2.4
 
 SONARA is an offline-first, album-centred personal music library.
 
@@ -27,9 +27,24 @@ A browser app cannot silently search every folder on the phone. The user must ch
 - SONARA branding and BEYOND THE SOUND. tagline.
 - Home sections for Playlists, Collections, Albums and Artists.
 - Twelve accent presets plus custom HEX selection.
-- The Playlists destination is a planned feature surface; playlist creation and management are not implemented in this build yet.
+- The Playlists destination includes the functional Favourites collection. Custom playlist creation and management remain planned.
 
 ## Storage compatibility
 The IndexedDB database name remains `sonora-db`, with schema version 2. Existing albums and tracks are retained. Do not clear browser storage when updating. Keep original audio files as backups.
 
 Open `index.html` in a modern browser, or serve the folder over HTTPS/localhost for installable PWA and service-worker behaviour.
+
+
+## 0.2.4 — Player and listening controls
+- Reworks the expanded player around album artwork, a thin seek bar and five playback controls.
+- Adds persistent repeat modes: Off, Repeat All and Repeat Current Track. The selected mode is saved locally until changed.
+- Adds shuffle of upcoming tracks while keeping the current track in place; favourited tracks receive a higher chance of appearing earlier. Turning shuffle off restores the normal queue order.
+- Adds an interactive queue view with track selection, Play Next, removal and drag reordering.
+- Adds a minimal artwork-tinted mini-player with Previous, Play/Pause, Next and Queue controls, without a progress bar.
+- Adds a persistent Favourites collection; the player heart adds or removes the current track.
+- Indicates the currently playing track in track lists using the selected SONARA accent.
+
+## Data compatibility
+- Keeps the IndexedDB database name `sonora-db` and schema version 2 from 0.2.3.
+- Favourites are stored as a property on each existing track record; no database reset or replacement is performed.
+- The existing album, track, rotation and source stores are retained. Do not clear browser storage when updating.
