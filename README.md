@@ -1,6 +1,14 @@
-# SONARA 0.2.8.1
+## 0.2.9 — Unified Player Icon Update
 
-## 0.2.8.1 — Album menu tap fix
+- Introduces a consistent rounded icon family for the expanded player and mini-player.
+- Shuffle and repeat states are communicated by their symbols rather than accent-colour changes.
+- Playback controls remain neutral; only the played progress segment and seek indicator adapt to album artwork.
+- Mini-player uses scaled-down player controls and the same queue symbol as the expanded player.
+- No database schema changes or library data reset.
+
+# SONARA 0.2.9
+
+## 0.2.9 — Album menu tap fix
 - Bound the album options button directly when the album detail screen is rendered, rather than relying on the generic dynamic-button binder.
 - Kept the menu actions and album artwork behaviour unchanged.
 - Bumped the service-worker cache so the patched JavaScript is fetched on update.

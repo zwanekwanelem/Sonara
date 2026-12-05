@@ -252,3 +252,23 @@ html{font-size:calc(16px * var(--user-font-scale,1))}body{font-family:var(--font
 
 /* SONARA 0.2.8 album artwork update */
 .album-detail-top{height:42px;display:flex;align-items:center;justify-content:space-between;margin:0 0 8px}.album-detail-top .back-btn{margin:0;width:42px;height:42px}.album-detail-top .album-detail-more{position:static;width:42px;height:42px;background:transparent;border:0;color:#aaa;border-radius:8px;font-size:25px}.detail-cover{background:#111}.detail-cover img{object-fit:contain}
+
+/* SONARA unified Now Playing icon system */
+.full-controls button,.mini-player .player-btn{display:grid;place-items:center;color:#eee;background:transparent;border:0;flex-shrink:0}
+.full-controls button svg{width:26px;height:26px;display:block;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.full-controls #shuffleBtn svg,.full-controls #repeatBtn svg{width:27px;height:27px}
+.full-controls #repeatBtn svg text{fill:currentColor;stroke:none;font-size:8px;font-weight:750}
+.full-controls .secondary-control{color:#eee}
+.full-controls .secondary-control.active{color:#eee}
+.full-controls .main-play{background:#eee;color:#080808}
+.full-controls .main-play svg{width:27px;height:27px;fill:currentColor;stroke:currentColor;stroke-width:1.5}
+.mini-player .player-btn{width:30px;min-width:30px;height:34px;padding:4px;color:#eee}
+.mini-player .player-btn svg{width:19px;height:19px;display:block;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.mini-player #playPause svg{width:21px;height:21px}
+.mini-player .mini-queue svg{width:20px;height:20px}
+.seek-area input[type=range]{background:linear-gradient(to right,var(--player-color,var(--accent)) 0%,var(--player-color,var(--accent)) var(--seek-progress,0%),#444 var(--seek-progress,0%),#444 100%)}
+.seek-area input[type=range]::-webkit-slider-thumb{background:var(--player-color,#eee)}
+.seek-area input[type=range]::-moz-range-thumb{background:var(--player-color,#eee)}
+
+.playlist-fav-mark svg,.favorite-playlist-art svg{width:20px;height:20px;display:block;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.playlist-fav-mark svg{width:14px;height:14px}

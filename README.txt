@@ -1,2 +1,2 @@
-SONARA 0.2.8.1 — Album menu tap fix
-Based on 0.2.8 Album Artwork Update.
+SONARA 0.2.9 — Unified Now Playing icons and mini-player controls.
+Based on the tested 0.2.8.1 Album Artwork Update.
