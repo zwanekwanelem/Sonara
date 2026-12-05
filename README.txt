@@ -1,3 +1,3 @@
-SONARA 0.2.4.3
-Focused layout and artist profile refinement patch.
-Keep existing browser storage; IndexedDB remains sonora-db, schema version 2.
+SONARA 0.2.5
+Focused navigation, artist artwork, Library layout and playback navigation fixes.
+Database remains sonora-db, schema version 2.

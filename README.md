@@ -1,15 +1,16 @@
-# SONARA 0.2.4.3
+# SONARA 0.2.5
 
-## 0.2.4.3 patch
-- Removed implicit comma separators from generated HTML collections across Home, Library, playlists, rotations, and track/album lists.
-- Kept album tiles in a consistent two-column grid on phones.
-- Stabilised the artist library grid so artist tiles occupy predictable grid cells.
-- Updated artist pages to use a Facebook-style cover/profile layout, with the circular profile image overlapping the lower-left edge of the cover.
-- Preserved the existing artist cover and profile photo editing controls.
-- Kept the existing navigation icons, player, queue, and playback behaviour.
-- Kept IndexedDB database name `sonora-db` and schema version 2 for existing library compatibility.
+## 0.2.5 update
+- Removed the redundant Library heading and moved the library tabs directly below the SONARA header.
+- Moved All / R&B / Hip-Hop / Beyond category filtering into the Genres tab.
+- Home Albums and Artists “See all” links now open their respective Library tabs.
+- Home artist tiles now open the selected artist and display the artist profile artwork.
+- Artist artwork changes refresh the Home artist rail as well as the Artists library.
+- Playback indicator refreshes no longer navigate away from the current page when tracks change.
+- Updated the service-worker cache version for the release.
 
-## Installation
-Replace the deployed app files with the contents of `Sonara-main`. Do not clear browser storage or site data; your music library is stored locally in IndexedDB.
-
-This patch has been checked for JavaScript syntax, HTML parsing, and ZIP integrity. Live Android playback and visual testing still need to be performed on-device.
+## Storage compatibility
+- IndexedDB database name remains `sonora-db`.
+- IndexedDB schema remains version 2.
+- No database reset or migration is introduced.
+- Existing local music and metadata are intended to remain in the same browser origin and profile.
