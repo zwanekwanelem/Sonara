@@ -1,4 +1,4 @@
-## 0.2.9 — Unified Player Icon Update
+## 0.3.0 — Unified Player Icon Update
 
 - Introduces a consistent rounded icon family for the expanded player and mini-player.
 - Shuffle and repeat states are communicated by their symbols rather than accent-colour changes.
@@ -6,9 +6,9 @@
 - Mini-player uses scaled-down player controls and the same queue symbol as the expanded player.
 - No database schema changes or library data reset.
 
-# SONARA 0.2.9
+# SONARA 0.3.0
 
-## 0.2.9 — Album menu tap fix
+## 0.3.0 — Album menu tap fix
 - Bound the album options button directly when the album detail screen is rendered, rather than relying on the generic dynamic-button binder.
 - Kept the menu actions and album artwork behaviour unchanged.
 - Bumped the service-worker cache so the patched JavaScript is fetched on update.
@@ -43,3 +43,9 @@
 - Existing playlists and rotations are assigned to the default experience during migration. Existing favourites, album favourites, play counts, and artist presentation settings are migrated into the default profile data.
 - Shared albums, tracks, audio blobs, metadata, and folder source records remain in their existing stores.
 - No database reset or music-library reimport is required.
+
+## 0.3.0 — Playlists and Collections
+- Reworked the Playlists page with a horizontal My Collections rail and a vertical My Playlists list.
+- Added dedicated functional pages for Favourites, Favourite albums, Recently Played, Recently Added and Most Played.
+- Collections use consistent rounded SVG iconography and retain profile-specific listening/favourite data.
+- Existing playlist creation, artwork, ordering and playback behaviour retained.
