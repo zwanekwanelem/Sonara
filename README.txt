@@ -1,2 +1,2 @@
-SONARA 0.2.6
-Personal playlists, artwork, favourites, sorting and six-item Home rails.
+SONARA 0.2.7
+Local accounts, profile-specific personal data, appearance and accessibility settings.
