@@ -1,4 +1,11 @@
-# SONARA 0.2.8
+# SONARA 0.2.8.1
+
+## 0.2.8.1 — Album menu tap fix
+- Bound the album options button directly when the album detail screen is rendered, rather than relying on the generic dynamic-button binder.
+- Kept the menu actions and album artwork behaviour unchanged.
+- Bumped the service-worker cache so the patched JavaScript is fetched on update.
+
+## 0.2.8 — Album Artwork Update
 
 ## 0.2.8 — Album Artwork Update
 - Moved the album navigation arrow and three-dot options menu onto one shared top row.
