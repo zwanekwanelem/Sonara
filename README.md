@@ -1,3 +1,8 @@
+## 0.3.2 — Home Collections Scope Fix
+- Removed Favourite albums from the Home Collections rail; it remains available in Playlists > My Collections.
+- Kept the other Home collection shortcuts and their existing destinations unchanged.
+- No database changes or user-data resets.
+
 ## 0.3.1 — Home Collections Navigation
 - Replaced the static Home collection shortcuts with the same five data-driven collections used on the Playlists page.
 - Reused the exact collection SVG icon definitions and matching collection colour treatments.
