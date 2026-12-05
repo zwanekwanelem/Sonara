@@ -1,2 +1,2 @@
-SONARA 0.2.7
-Local accounts, profile-specific personal data, appearance and accessibility settings.
+SONARA 0.2.8 — Album Artwork Update
+Built on 0.2.7 Accounts & Accessibility.

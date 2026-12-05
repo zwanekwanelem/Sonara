@@ -1,4 +1,14 @@
-# SONARA 0.2.7
+# SONARA 0.2.8
+
+## 0.2.8 — Album Artwork Update
+- Moved the album navigation arrow and three-dot options menu onto one shared top row.
+- Added album artwork replacement from the album options menu.
+- Preserved PNG transparency and JPEG image data without recompressing artwork.
+- Added explicit track-artwork overrides and a Use album artwork reset action.
+- New imports retain embedded artwork and use the album image as the default artwork when available.
+- Album artwork changes propagate to tracks inheriting album artwork, library views, search results, and player artwork.
+- Fixed the album track indicator so selecting another song immediately updates the highlighted current track.
+- Kept album and track artwork in the shared library, independent of the active profile.
 
 ## 0.2.7 — Accounts & Accessibility
 - Added local multi-user profiles with unique 4–30 character display names and optional profile pictures.
@@ -13,7 +23,7 @@
 - Online registration and synchronisation remain out of scope.
 
 ## Storage compatibility
-- IndexedDB database name remains `sonora-db`; schema advances from version 3 to version 4.
+- IndexedDB database name remains `sonora-db`; schema remains version 4 (no database reset or schema migration is required for 0.2.8).
 - Adds `profiles` and `profileData` stores without deleting or recreating existing stores.
 - Existing playlists and rotations are assigned to the default experience during migration. Existing favourites, album favourites, play counts, and artist presentation settings are migrated into the default profile data.
 - Shared albums, tracks, audio blobs, metadata, and folder source records remain in their existing stores.
