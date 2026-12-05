@@ -299,3 +299,8 @@ html{font-size:calc(16px * var(--user-font-scale,1))}body{font-family:var(--font
 .collection-detail-art.collection-icon-recently-added{background:#202a20;color:#a5c99c}
 .collection-detail-art.collection-icon-most-played{background:#30271c;color:#d9b77f}
 @media(min-width:600px){.collection-rail-card,.collection-rail-art{width:145px}.collection-rail-card{flex-basis:145px}.collection-rail-art{height:145px}}
+
+/* SONARA 0.3.1 — Home collections share the Playlists collection icon system */
+.home-collection-icon{width:36px;height:36px;border-radius:9px;display:grid;place-items:center;margin-bottom:4px}
+.home-collection-icon svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.collection-tile{cursor:pointer}

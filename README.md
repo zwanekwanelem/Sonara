@@ -1,3 +1,10 @@
+## 0.3.1 — Home Collections Navigation
+- Replaced the static Home collection shortcuts with the same five data-driven collections used on the Playlists page.
+- Reused the exact collection SVG icon definitions and matching collection colour treatments.
+- Home collection cards open their corresponding dedicated collection pages.
+- Added Favourite albums to Home Collections for parity with the Playlists collection rail.
+- Updated the service-worker cache version. No database schema or stored user data changes.
+
 ## 0.3.0 — Unified Player Icon Update
 
 - Introduces a consistent rounded icon family for the expanded player and mini-player.
