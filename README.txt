@@ -1,2 +1,3 @@
-SONARA 0.2.9 — Unified Now Playing icons and mini-player controls.
-Based on the tested 0.2.8.1 Album Artwork Update.
+SONARA 0.3.4 — Home Playlist Sizing
+
+Home playlist artwork tiles now use the same square dimensions as Home album artwork tiles at each responsive breakpoint. Existing playlist labels, favourite marker, navigation, and library data are preserved. No database changes or migrations.
