@@ -1,4 +1,4 @@
-## 0.3.9 — Rotations and drag-and-drop custom ordering
+## 0.3.10 — Rotation layout polish and contextual drag handles
 
 - Dedicated rotation detail pages with album artwork and visible Play control.
 - Three-dot rotation menu for adding/removing albums and deleting a rotation.
