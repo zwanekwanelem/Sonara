@@ -328,3 +328,11 @@ html{font-size:calc(16px * var(--user-font-scale,1))}body{font-family:var(--font
 .mini-player .mini-art img{width:100%;height:100%;object-fit:contain;display:block}
 .seek-area input[type=range]::-webkit-slider-thumb{background:#fff}
 .seek-area input[type=range]::-moz-range-thumb{background:#fff}
+
+
+/* SONARA 0.3.6 — actual mini artwork fit and visible white seek handle */
+.mini-player .mini-art { overflow:hidden; padding:0; display:grid; place-items:center; }
+.mini-player .mini-art img { width:100% !important; height:100% !important; object-fit:contain !important; object-position:center; display:block; }
+.seek-area input[type="range"] { position:relative !important; display:block !important; opacity:1 !important; left:auto !important; top:auto !important; width:100% !important; height:4px !important; margin:0 !important; padding:0 !important; appearance:none !important; -webkit-appearance:none !important; border:0 !important; border-radius:99px !important; background:linear-gradient(to right,var(--player-color,var(--accent)) 0%,var(--player-color,var(--accent)) var(--seek-progress,0%),#444 var(--seek-progress,0%),#444 100%) !important; touch-action:pan-y; cursor:pointer; }
+.seek-area input[type="range"]::-webkit-slider-thumb { appearance:none !important; -webkit-appearance:none !important; width:12px !important; height:12px !important; border-radius:50% !important; background:#fff !important; border:0 !important; box-shadow:0 0 0 2px rgba(0,0,0,.25) !important; }
+.seek-area input[type="range"]::-moz-range-thumb { width:12px !important; height:12px !important; border-radius:50% !important; background:#fff !important; border:0 !important; }
