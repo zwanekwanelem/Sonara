@@ -322,3 +322,9 @@ html{font-size:calc(16px * var(--user-font-scale,1))}body{font-family:var(--font
 #homePlaylists .rail-playlist .playlist-card-art{width:126px;height:auto;aspect-ratio:1;flex:0 0 126px;}
 @media(min-width:600px){#homePlaylists .rail-playlist{width:145px;flex-basis:145px}#homePlaylists .rail-playlist .playlist-card-art{width:145px;flex-basis:145px}}
 @media(max-width:370px){#homePlaylists .rail-playlist{width:112px;flex-basis:112px}#homePlaylists .rail-playlist .playlist-card-art{width:112px;flex-basis:112px}}
+
+
+/* SONARA 0.3.5 — fit mini-player artwork and keep seek handle white */
+.mini-player .mini-art img{width:100%;height:100%;object-fit:contain;display:block}
+.seek-area input[type=range]::-webkit-slider-thumb{background:#fff}
+.seek-area input[type=range]::-moz-range-thumb{background:#fff}
