@@ -340,3 +340,9 @@ html{font-size:calc(16px * var(--user-font-scale,1))}body{font-family:var(--font
 
 /* SONARA 0.3.7 — unified album and playlist detail actions */
 .album-detail-actions{display:flex;align-items:center;justify-content:flex-end;gap:12px;margin:18px 2px 18px}.album-detail-actions .heart-btn,.playlist-detail-actions .heart-btn{background:transparent;border:0;color:#aaa}.album-detail-actions .heart-btn.active,.playlist-detail-actions .heart-btn.active{color:var(--accent)}.music-action-btn{display:grid;place-items:center;flex:0 0 44px;width:44px;height:44px;padding:0}.music-action-btn svg{width:25px;height:25px;display:block;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.music-action-btn.play-action svg{fill:currentColor;stroke:none}.playlist-detail-actions .music-action-btn{width:45px;height:45px;flex-basis:45px}.playlist-detail-actions .music-action-btn svg{width:25px;height:25px}.playlist-detail-actions .music-action-btn.play-action svg{fill:currentColor;stroke:none}
+
+/* SONARA 0.3.8 — centred collection actions, matching playlist action controls */
+.music-action-row{display:flex;align-items:center;justify-content:center;gap:18px;margin:18px auto 22px}
+.music-action-row .music-action-btn{display:grid;place-items:center;width:45px;height:45px;flex:0 0 45px;padding:0}
+.music-action-row .music-action-btn svg{width:25px;height:25px;display:block;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.music-action-row .music-action-btn.play-action svg{fill:currentColor;stroke:none}
