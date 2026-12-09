@@ -18,3 +18,12 @@
 - The same handle-based interaction is used for reordering upcoming queue tracks.
 - Rotation playback follows saved album order and original track order with shuffle off; shuffle applies across the entire rotation.
 - Existing local music, profile data and saved collections are preserved.
+
+
+## Version 0.3.12 — Multiple artist credits
+
+- Track artist credits now support multiple artists.
+- Album artist credits are stored separately and support multiple equally credited artists.
+- Artist pages include tracks credited to that artist and albums credited to that artist.
+- Existing single-artist records remain compatible; no database version change is required.
+- Artist names in the edit form are entered as comma-separated values.

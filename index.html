@@ -6,8 +6,6 @@
 <meta name="theme-color" content="#000000">
 <meta name="description" content="A personal, album-first music library.">
 <link rel="manifest" href="manifest.json">
-<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
 <title>SONARA — Beyond the Sound.</title>
 <link rel="stylesheet" href="style.css">
 </head>
@@ -83,8 +81,9 @@
 <div class="modal hidden" id="trackModal"><div class="modal-panel">
   <div class="modal-head"><div><div class="eyebrow">YOUR MUSIC</div><h2>Edit track details</h2></div><button class="icon-btn" data-close="trackModal">✕</button></div>
   <label class="field-label" for="editTitle">Song title</label><input id="editTitle" placeholder="Song title">
-  <label class="field-label" for="editArtist">Artist</label><input id="editArtist" placeholder="Add artist">
+  <label class="field-label" for="editArtist">Track artists</label><input id="editArtist" placeholder="e.g. Drake, 21 Savage"><p class="muted">Add every artist credited on this song, separated by commas.</p>
   <label class="field-label" for="editAlbum">Album</label><input id="editAlbum" placeholder="Add album">
+  <label class="field-label" for="editAlbumArtists">Album artists</label><input id="editAlbumArtists" placeholder="e.g. Drake, 21 Savage"><p class="muted">Shared albums can have multiple equally credited artists.</p>
   <label class="field-label" for="editCategory">Category</label><select id="editCategory"><option value="">Uncategorised</option><option>R&B</option><option>Hip-Hop</option><option>Beyond</option></select>
   <label class="field-label" for="editTrackArt">Track artwork (PNG or JPEG)</label><input id="editTrackArt" type="file" accept="image/png,image/jpeg,.png,.jpg,.jpeg"><p class="muted">A custom track image overrides the album artwork.</p><button class="secondary-btn" type="button" id="resetTrackArt" data-reset="false">Use album artwork</button><div id="trackStatus" class="status"></div>
   <div class="modal-actions"><button class="secondary-btn" data-close="trackModal">Cancel</button><button class="primary-btn" id="saveTrackDetails">Save details</button></div>

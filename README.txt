@@ -10,3 +10,7 @@ SONARA 0.3.11 — Final library, player and settings polish
 - Queue drag-and-drop reordering remains available through dedicated handles.
 
 Built from the accepted SONARA 0.3.10 baseline. Existing IndexedDB database version and saved user data are preserved.
+
+
+Version 0.3.12: Multiple artist credits
+Track artists and album artists are now separate multi-artist credits. Artist pages show shared albums for every credited album artist and tracks for every credited track artist. Enter multiple names separated by commas in the edit track details screen. Existing library records remain compatible.
