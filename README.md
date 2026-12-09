@@ -27,3 +27,16 @@
 - Artist pages include tracks credited to that artist and albums credited to that artist.
 - Existing single-artist records remain compatible; no database version change is required.
 - Artist names in the edit form are entered as comma-separated values.
+
+
+Version 0.3.13: Album grouping correction
+Album identity is now determined by the album title and the set of album artists, independent of track artist credits and artist ordering. Songs with different track artists are kept together in the same matching album. Existing album and track records are preserved.
+
+
+## Version 0.3.14 — Album library and track-order updates
+
+- Empty albums are hidden from album library views, home album rails, search results, artist discographies and rotation album pickers. Album records are retained in storage; hiding an empty album does not delete it.
+- Album detail pages support custom track ordering using the same hold-and-drag handle interaction used elsewhere.
+- Each album stores its own track order, independently of track artist credits.
+- Restore original order returns tracks to their initial library/import sequence recorded when the album is first opened after this update.
+- Existing database schema and music files are preserved.
