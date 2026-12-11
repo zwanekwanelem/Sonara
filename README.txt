@@ -24,5 +24,8 @@ Version 0.3.14: Album library and track-order updates
 Empty albums are hidden from album listings, home album rails, search, artist discographies and rotation pickers without deleting their records. Album detail pages support hold-and-drag track ordering and restoring the original sequence. The existing database schema and stored music are preserved.
 
 
-SONARA 0.3.15
+SONARA 0.3.16
 In-app experience refinement: album details editor, album and artist discography sorting, blurred live search for artists/albums/tracks, playing equalizer indicator, page transitions, responsive landscape/wide-screen player layout, and non-destructive collection removal. Existing local music and IndexedDB data are preserved.
+
+
+Version 0.3.16: refined full-player spacing; redesigned Genres around R&B, Hip-Hop, Pop and Other; removed album-card overflow menus while retaining the menu inside opened albums. Legacy Beyond category entries are displayed under Other.

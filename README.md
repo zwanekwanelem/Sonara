@@ -42,7 +42,7 @@ Album identity is now determined by the album title and the set of album artists
 - Existing database schema and music files are preserved.
 
 
-## Version 0.3.15 — In-app experience refinement
+## Version 0.3.16 — In-app experience refinement
 
 - Add a dedicated album details editor for album title, album artist, release year and genre. Album title, artist and genre updates are applied across the album's tracks; release year is stored with the album.
 - Add alphabetical / recently-added album sorting and release-year / alphabetical artist discography sorting.
@@ -51,3 +51,6 @@ Album identity is now determined by the album title and the set of album artists
 - Add page transition motion and improve player sizing for landscape and wider screens.
 - Allow tracks to be removed from applicable collections without deleting the underlying audio track.
 - Preserve existing IndexedDB stores and local music data.
+
+
+Version 0.3.16: refined full-player spacing; redesigned Genres around R&B, Hip-Hop, Pop and Other; removed album-card overflow menus while retaining the menu inside opened albums. Legacy Beyond category entries are displayed under Other.

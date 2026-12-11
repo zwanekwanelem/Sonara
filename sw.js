@@ -1,4 +1,4 @@
-const CACHE='sonara-shell-v0-3-15';
+const CACHE='sonara-shell-v0-3-16';
 const FILES=['./','./index.html','./style.css','./app.js','./manifest.json'];
 self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',event=>{event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>(key.startsWith('sonora-shell-')||key.startsWith('sonara-shell-'))&&key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim()))});
