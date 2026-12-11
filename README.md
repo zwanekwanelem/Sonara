@@ -40,3 +40,14 @@ Album identity is now determined by the album title and the set of album artists
 - Each album stores its own track order, independently of track artist credits.
 - Restore original order returns tracks to their initial library/import sequence recorded when the album is first opened after this update.
 - Existing database schema and music files are preserved.
+
+
+## Version 0.3.15 — In-app experience refinement
+
+- Add a dedicated album details editor for album title, album artist, release year and genre. Album title, artist and genre updates are applied across the album's tracks; release year is stored with the album.
+- Add alphabetical / recently-added album sorting and release-year / alphabetical artist discography sorting.
+- Improve the search overlay with a blurred view of the current page and live artist, album and track matches.
+- Add a live equalizer indicator at the end of the currently playing track row.
+- Add page transition motion and improve player sizing for landscape and wider screens.
+- Allow tracks to be removed from applicable collections without deleting the underlying audio track.
+- Preserve existing IndexedDB stores and local music data.
