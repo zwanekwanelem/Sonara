@@ -421,16 +421,43 @@ html{font-size:calc(16px * var(--user-font-scale,1))}body{font-family:var(--font
 .player-visual-slot .player-artwork{width:100%;height:100%;margin:0;object-fit:contain}
 .full-track-row{margin-bottom:8px}
 .full-controls{margin:14px 4px 4px}
-@media(max-height:740px) and (orientation:portrait){.player-visual-slot{width:100%;margin:0 auto}.full-player{gap:clamp(7px,1.3vh,12px)}.full-controls{margin-top:14px}}
+@media(max-height:740px) and (orientation:portrait){.player-visual-slot{width:min(70vw,34vh,360px);margin:5px auto 8px}.full-player{gap:6px}.full-controls{margin-top:8px}}
 @media(max-width:360px){.genre-category-tabs{gap:4px;padding:4px}.genre-category-tabs button{font-size:11px}}
 
-
-/* SONARA 0.3.16a — restore player artwork scale and rebalance vertical spacing */
-.full-player{gap:clamp(8px,1.5vh,16px)}
-.player-visual-slot{flex:1 1 0;min-height:0;width:100%;aspect-ratio:auto;margin:0 auto;display:grid;place-items:center;overflow:visible}
-.player-visual-slot .player-artwork{width:min(76vw,min(46vh,430px),66vw);height:auto;aspect-ratio:1;margin:0;flex:0 0 auto;object-fit:contain}
-.full-track-row{margin:0 5px 12px}
-.seek-area{margin:0 7px}
-.full-controls{margin:18px 4px 8px}
-@media(min-width:760px){.player-visual-slot .player-artwork{width:min(52vw,min(55vh,480px))}}
-@media(orientation:landscape) and (max-height:600px){.player-visual-slot{width:auto;margin:0}.player-visual-slot .player-artwork{width:min(44vh,min(42vw,360px));height:auto}.full-controls{margin:6px 0 0}}
+/* SONARA 0.3.17 — restore original player artwork and spacing; use spare height below the artwork */
+@media (orientation: portrait) {
+  .full-player {
+    height: 100dvh;
+    min-height: 100dvh;
+    box-sizing: border-box;
+    justify-content: flex-start;
+    gap: 0;
+    padding-bottom: calc(10px + env(safe-area-inset-bottom));
+  }
+  .player-visual-slot {
+    flex: 1 1 auto;
+    min-height: 0;
+    width: 100%;
+    aspect-ratio: auto;
+    margin: 0 auto;
+    display: grid;
+    place-items: center;
+    overflow: visible;
+  }
+  .player-visual-slot .player-artwork {
+    width: min(76vw, 360px);
+    height: auto;
+    aspect-ratio: 1;
+    margin: clamp(12px, 2vh, 28px) auto;
+    flex-shrink: 0;
+  }
+  .full-track-row {
+    margin: 0 5px 18px;
+  }
+  .seek-area {
+    margin: 0 7px;
+  }
+  .full-controls {
+    margin: 23px 4px 0;
+  }
+}
