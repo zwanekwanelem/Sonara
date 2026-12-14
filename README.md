@@ -1,3 +1,9 @@
+## Version 0.3.24 — Global mini-player
+
+- Keep the mini-player visible across Home, Library, Playlists, Rotations, Collections and all detail pages.
+- Hide the mini-player only on the Accounts Centre and its settings subpages.
+- Preserve existing mini-player controls, playback behaviour, queue access and saved library data.
+- Update the service-worker shell cache version so the new interface is fetched without clearing browser data.
 ## 0.3.11 — Final library, player and settings polish
 
 - Add the currently playing track to an existing or newly created playlist from the main player menu.

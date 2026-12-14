@@ -1,3 +1,9 @@
+SONARA 0.3.24 — Global mini-player
+
+- Mini-player remains visible across the app except Accounts Centre and settings subpages.
+- Existing playback controls, queue access and saved library data are preserved.
+- Service-worker shell cache version updated for normal deployment refresh.
+
 SONARA 0.3.11 — Final library, player and settings polish
 
 - Add the currently playing track to an existing or newly created playlist from the main player menu.
