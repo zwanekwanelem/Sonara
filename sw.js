@@ -1,5 +1,5 @@
 /* SONARA app-shell cache. Keep this separate from IndexedDB/localStorage. */
-const CACHE = 'sonara-shell-v0-3-21';
+const CACHE = 'sonara-shell-v0-3-22';
 const SHELL_FILES = ['./', './index.html', './style.css', './app.js', './manifest.json'];
 
 self.addEventListener('install', event => {

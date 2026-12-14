@@ -568,3 +568,16 @@ html{font-size:calc(16px * var(--user-font-scale,1))}body{font-family:var(--font
     transform:none;
   }
 }
+
+
+/* SONARA 0.3.22 — give the lower playback controls more vertical breathing room */
+@media (orientation:portrait){
+  .player-controls-header{padding:12px 0 8px}
+  .player-controls-header .full-track-row{min-height:48px}
+  .player-controls-header .seek-area{margin-top:18px}
+  .player-controls-header .time-row{margin-top:8px}
+  .player-controls-header .full-controls{margin-top:22px}
+}
+@media(max-width:390px) and (orientation:portrait){
+  .player-controls-header .full-controls{margin-top:18px}
+}
