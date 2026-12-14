@@ -1,3 +1,7 @@
+SONARA 0.3.29 — Dedicated search page and recent searches
+
+Search now opens as a dedicated page with a centered search field, grouped artist/album/track results, direct artist and album navigation, and locally saved recent searches. Existing search and playback functionality is retained. No music database schema changes.
+
 SONARA 0.3.27 — Rotation album quick editing
 
 - Mini-player remains visible across the app except Accounts Centre and settings subpages.
