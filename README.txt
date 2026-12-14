@@ -31,7 +31,7 @@ In-app experience refinement: album details editor, album and artist discography
 Version 0.3.16: refined full-player spacing; redesigned Genres around R&B, Hip-Hop, Pop and Other; removed album-card overflow menus while retaining the menu inside opened albums. Legacy Beyond category entries are displayed under Other.
 
 
-SONARA 0.3.18 — Player layout and navigation
+SONARA 0.3.19 — Player layout and navigation
 - Fixed top and bottom player headers with a flexible shared middle stage for artwork and the full queue.
 - Artwork is independently sized within the available middle stage; queue content scrolls through the same full region.
 - Android/browser Back and the in-player back arrow close the full player to the mini-player before app-page navigation.
