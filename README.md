@@ -1,4 +1,4 @@
-## Version 0.3.24 — Global mini-player
+## Version 0.3.26 — Rotation album quick editing
 
 - Keep the mini-player visible across Home, Library, Playlists, Rotations, Collections and all detail pages.
 - Hide the mini-player only on the Accounts Centre and its settings subpages.
@@ -67,3 +67,6 @@ Version 0.3.16: refined full-player spacing; redesigned Genres around R&B, Hip-H
 - Artwork remains independently sized within the available middle stage; queue content scrolls through the same full region.
 - Android/browser Back and the in-player back arrow now close the full player to the mini-player before navigating through app pages.
 - Existing playback, queue, artwork, and library data structures are preserved.
+
+
+Version 0.3.26: Albums inside Rotations now open a dedicated album screen. From there, tracks can be played, shuffled, queued, reordered, and restored to original order; album options provide artwork and metadata editing.

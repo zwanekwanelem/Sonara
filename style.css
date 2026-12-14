@@ -582,3 +582,11 @@ html{font-size:calc(16px * var(--user-font-scale,1))}body{font-family:var(--font
   .player-controls-header .full-controls{margin-top:18px}
 }
 .playlist-create-inline{display:grid;gap:7px;padding:12px 0 2px;border-top:1px solid #242424;margin-top:10px}.playlist-create-inline input{width:100%;background:#101010;border:1px solid #303030;border-radius:10px;color:#fff;padding:12px;font-size:13px}.playlist-create-inline input:focus{outline:1px solid var(--accent);border-color:var(--accent)}
+
+/* Rotation album detail: dedicated, focused album editor opened from a rotation. */
+.rotation-album-open{display:flex;align-items:center;gap:10px;flex:1;min-width:0;padding:0;border:0;background:transparent;color:inherit;text-align:left;cursor:pointer}
+.rotation-album-open .rotation-album-info{flex:1;min-width:0}
+.rotation-album-chevron{flex:0 0 auto;color:var(--muted);font-size:22px;padding:0 5px}
+.rotation-album-quick-actions{display:flex;align-items:center;justify-content:center;gap:9px;flex-wrap:wrap;margin:22px 0 30px}
+.rotation-album-quick-actions .secondary-btn{min-height:42px;padding:0 14px}
+.rotation-album-quick-actions .circle-action{width:44px;height:44px;flex:0 0 44px}
