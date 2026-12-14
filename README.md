@@ -54,3 +54,10 @@ Album identity is now determined by the album title and the set of album artists
 
 
 Version 0.3.16: refined full-player spacing; redesigned Genres around R&B, Hip-Hop, Pop and Other; removed album-card overflow menus while retaining the menu inside opened albums. Legacy Beyond category entries are displayed under Other.
+
+
+## Version 0.3.18 — Player layout and navigation
+- The Now Playing screen now uses fixed top and bottom control headers with a flexible shared middle stage for artwork and the full queue.
+- Artwork remains independently sized within the available middle stage; queue content scrolls through the same full region.
+- Android/browser Back and the in-player back arrow now close the full player to the mini-player before navigating through app pages.
+- Existing playback, queue, artwork, and library data structures are preserved.
