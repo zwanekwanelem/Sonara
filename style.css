@@ -581,3 +581,4 @@ html{font-size:calc(16px * var(--user-font-scale,1))}body{font-family:var(--font
 @media(max-width:390px) and (orientation:portrait){
   .player-controls-header .full-controls{margin-top:18px}
 }
+.playlist-create-inline{display:grid;gap:7px;padding:12px 0 2px;border-top:1px solid #242424;margin-top:10px}.playlist-create-inline input{width:100%;background:#101010;border:1px solid #303030;border-radius:10px;color:#fff;padding:12px;font-size:13px}.playlist-create-inline input:focus{outline:1px solid var(--accent);border-color:var(--accent)}
