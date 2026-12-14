@@ -1,12 +1,3 @@
-## Version 0.3.29 — Dedicated search page and recent searches
-
-- Search opens as a full in-app page with a centered, wide search field at the top.
-- Search results are grouped into Artists, Albums and Tracks, with clear artwork and labels.
-- Artist and album results open their dedicated detail pages; track results play the selected track in its album context.
-- Matching includes artist names across albums and tracks, and album names across their tracks.
-- Recent searches are saved locally, shown before typing, can be selected to search again, and can be cleared.
-- Existing search matching and playback behaviour are retained; no music database or IndexedDB schema changes.
-
 ## Version 0.3.28 — Live rotation album collage
 
 - Rotation cards and detail headers preview up to the four most recently added albums.
