@@ -1,4 +1,4 @@
-## Version 0.3.26 — Rotation album quick editing
+## Version 0.3.27 — Rotation album quick editing
 
 - Keep the mini-player visible across Home, Library, Playlists, Rotations, Collections and all detail pages.
 - Hide the mini-player only on the Accounts Centre and its settings subpages.
@@ -69,4 +69,4 @@ Version 0.3.16: refined full-player spacing; redesigned Genres around R&B, Hip-H
 - Existing playback, queue, artwork, and library data structures are preserved.
 
 
-Version 0.3.26: Albums inside Rotations now open a dedicated album screen. From there, tracks can be played, shuffled, queued, reordered, and restored to original order; album options provide artwork and metadata editing.
+Version 0.3.27: Albums inside Rotations now open a dedicated album screen. From there, tracks can be played, shuffled, queued, reordered, and restored to original order; album options provide artwork and metadata editing.

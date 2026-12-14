@@ -1,4 +1,4 @@
-SONARA 0.3.26 — Rotation album quick editing
+SONARA 0.3.27 — Rotation album quick editing
 
 - Mini-player remains visible across the app except Accounts Centre and settings subpages.
 - Existing playback controls, queue access and saved library data are preserved.
@@ -44,4 +44,4 @@ SONARA 0.3.19 — Player layout and navigation
 - Existing playback, queue, artwork, and library data structures are preserved.
 
 
-Version 0.3.26: Albums inside Rotations now open a dedicated album screen. From there, tracks can be played, shuffled, queued, reordered, and restored to original order; album options provide artwork and metadata editing.
+Version 0.3.27: Albums inside Rotations now open a dedicated album screen. From there, tracks can be played, shuffled, queued, reordered, and restored to original order; album options provide artwork and metadata editing.
