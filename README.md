@@ -1,3 +1,9 @@
+## Version 0.3.28 — Live rotation album collage
+
+- Rotation cards and detail headers preview up to the four most recently added albums.
+- Collage automatically reflects additions/removals and adapts its layout for one, two, three or four albums.
+- Existing rotation ordering, navigation and playback behaviour remain unchanged.
+
 ## Version 0.3.27 — Rotation album quick editing
 
 - Keep the mini-player visible across Home, Library, Playlists, Rotations, Collections and all detail pages.
