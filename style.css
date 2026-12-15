@@ -592,7 +592,8 @@ html{font-size:calc(16px * var(--user-font-scale,1))}body{font-family:var(--font
 .rotation-album-quick-actions .circle-action{width:44px;height:44px;flex:0 0 44px}
 
 
-/* SONARA 0.4.1 — raise the complete lower player control group without changing its internal spacing. */
+/* SONARA 0.4.2 — position the complete lower player group closer to the reference layout.
+   Translate the group as one unit: internal spacing and artwork dimensions remain unchanged. */
 @media (orientation:portrait){
-  .player-controls-header{transform:translateY(-clamp(12px,1.1vh,18px));}
+  .player-controls-header{transform:translateY(-clamp(22px,3vh,30px));}
 }
