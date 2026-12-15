@@ -549,10 +549,10 @@ html{font-size:calc(16px * var(--user-font-scale,1))}body{font-family:var(--font
 }
 
 
-/* SONARA 0.3.21 — refine artwork-to-controls spacing and isolate queue view */
-/* The artwork is intentionally shifted toward the lower control group without resizing it. */
+/* SONARA 0.4.4 — raise artwork slightly while preserving its dimensions. */
+/* A smaller positive offset lifts the cover relative to the previous layout. */
 .player-visual-slot .player-artwork:not(.hidden){
-  transform:translateY(clamp(22px,7vh,78px));
+  transform:translateY(clamp(8px,4vh,48px));
 }
 /* The artwork's display:grid rule must never override the hidden state while Up Next is open. */
 .player-visual-slot .player-artwork.hidden{
@@ -560,7 +560,7 @@ html{font-size:calc(16px * var(--user-font-scale,1))}body{font-family:var(--font
 }
 @media(max-height:740px) and (orientation:portrait){
   .player-visual-slot .player-artwork:not(.hidden){
-    transform:translateY(clamp(14px,4vh,34px));
+    transform:translateY(clamp(6px,2vh,20px));
   }
 }
 @media(orientation:landscape) and (max-height:600px){

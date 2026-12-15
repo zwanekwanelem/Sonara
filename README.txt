@@ -46,3 +46,9 @@ SONARA 0.3.19 — Player layout and navigation
 
 Version 0.3.27: Albums inside Rotations now open a dedicated album screen. From there, tracks can be played, shuffled, queued, reordered, and restored to original order; album options provide artwork and metadata editing.
 \nSONARA 0.4.2 — Player bottom layout refinement\n- Raise the complete lower player control group slightly as a single unit on portrait screens.\n- Preserve internal control spacing, artwork dimensions, playback logic, and stored library data.\n- Service-worker cache version updated to 0.4.2.\n
+
+SONARA 0.4.4 — Player artwork position
+- Raise the artwork slightly within the existing visual area without changing its size.
+- Preserve the 0.4.3 bottom control spacing and internal control layout.
+- No playback, library, database, or stored-data changes.
+- Service-worker cache version updated to 0.4.4.
