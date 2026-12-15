@@ -1,3 +1,10 @@
+## Version 0.4.1 — Player control group positioning
+
+- Raise the complete lower player control section slightly on portrait screens.
+- Preserve spacing and sizing between song information, seek bar, timestamps and playback controls.
+- Keep artwork dimensions and position unchanged.
+- No playback logic, library data, IndexedDB schema or other features changed.
+
 ## Version 0.4 — Live rotation album collage
 
 - Rotation cards and detail headers preview up to the four most recently added albums.

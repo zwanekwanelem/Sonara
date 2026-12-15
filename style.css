@@ -590,3 +590,9 @@ html{font-size:calc(16px * var(--user-font-scale,1))}body{font-family:var(--font
 .rotation-album-quick-actions{display:flex;align-items:center;justify-content:center;gap:9px;flex-wrap:wrap;margin:22px 0 30px}
 .rotation-album-quick-actions .secondary-btn{min-height:42px;padding:0 14px}
 .rotation-album-quick-actions .circle-action{width:44px;height:44px;flex:0 0 44px}
+
+
+/* SONARA 0.4.1 — raise the complete lower player control group without changing its internal spacing. */
+@media (orientation:portrait){
+  .player-controls-header{transform:translateY(-clamp(12px,1.1vh,18px));}
+}
