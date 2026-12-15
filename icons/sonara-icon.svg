@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+  <linearGradient id="ocean" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0B4775"/>
+    <stop offset="0.48" stop-color="#032B4D"/>
+    <stop offset="1" stop-color="#01172D"/>
+  </linearGradient>
+  <linearGradient id="ice" x1="0" y1="0" x2="0.85" y2="1">
+    <stop offset="0" stop-color="#F1FBFF"/>
+    <stop offset="0.42" stop-color="#BDEBFF"/>
+    <stop offset="1" stop-color="#75C7F1"/>
+  </linearGradient>
+  <radialGradient id="glow" cx="50%" cy="35%" r="70%">
+    <stop offset="0" stop-color="#2C8AC0" stop-opacity=".20"/>
+    <stop offset="1" stop-color="#2C8AC0" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect width="512" height="512" rx="112" fill="url(#ocean)"/>
+<rect width="512" height="512" rx="112" fill="url(#glow)"/>
+<g transform="translate(125 72) scale(1.05)" fill="url(#ice)" stroke="#E4F7FF" stroke-width="0.65" stroke-linejoin="round">
+  <path d="M 236,25 L 224,27 L 191,38 L 188,38 L 139,56 L 116,67 L 114,67 L 112,69 L 93,78 L 64,98 L 49,113 L 41,126 L 37,138 L 36,150 L 37,151 L 38,161 L 44,174 L 49,181 L 62,194 L 82,208 L 114,226 L 116,226 L 135,237 L 137,237 L 152,245 L 178,261 L 180,255 L 180,242 L 174,227 L 161,212 L 129,189 L 117,179 L 104,165 L 98,155 L 94,141 L 95,125 L 99,113 L 110,96 L 120,85 L 142,67 L 156,58 L 187,42 L 207,34 Z"/>
+  <path d="M 150,118 L 148,120 L 147,134 L 149,142 L 156,155 L 172,171 L 194,187 L 210,201 L 223,217 L 226,223 L 229,234 L 228,253 L 222,267 L 214,279 L 201,293 L 188,304 L 165,319 L 154,324 L 152,326 L 150,326 L 127,337 L 91,349 L 105,346 L 118,341 L 131,338 L 175,323 L 180,320 L 185,319 L 192,315 L 201,312 L 227,299 L 248,286 L 271,265 L 279,253 L 283,242 L 284,222 L 282,214 L 274,199 L 261,185 L 237,168 L 171,132 Z"/>
+</g>
+</svg>
