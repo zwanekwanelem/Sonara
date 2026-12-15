@@ -592,8 +592,10 @@ html{font-size:calc(16px * var(--user-font-scale,1))}body{font-family:var(--font
 .rotation-album-quick-actions .circle-action{width:44px;height:44px;flex:0 0 44px}
 
 
-/* SONARA 0.4.2 — position the complete lower player group closer to the reference layout.
-   Translate the group as one unit: internal spacing and artwork dimensions remain unchanged. */
+/* SONARA 0.4.3 — reserve visible breathing room below the playback controls.
+   Move the whole control group through layout spacing, not a visual-only transform.
+   Keep the artwork at its established square dimensions. */
 @media (orientation:portrait){
-  .player-controls-header{transform:translateY(-clamp(22px,3vh,30px));}
+  .player-controls-header{transform:none;margin-bottom:clamp(34px,5vh,46px);}
+  .player-visual-slot .player-artwork{flex-shrink:0;}
 }
