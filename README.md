@@ -1,4 +1,4 @@
-## Version 0.3.28 — Live rotation album collage
+## Version 0.4 — Live rotation album collage
 
 - Rotation cards and detail headers preview up to the four most recently added albums.
 - Collage automatically reflects additions/removals and adapts its layout for one, two, three or four albums.
