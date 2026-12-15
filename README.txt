@@ -59,3 +59,13 @@ SONARA 0.4.5 — Navigation stability
 - Mini-player playback controls no longer trigger full-player navigation. Only the artwork and track information open the full player; the queue control opens the queue intentionally.
 - Saving edited track details returns to the context where editing began. It refreshes the originating album only when the editor was opened from that album, avoiding stale current-album navigation.
 - No database schema, IndexedDB identity, or stored music data changes.
+
+
+SONARA 0.4.7 — Per-play listening threshold correction
+
+- Each new playback of a track starts a fresh 20-second listening threshold.
+- Repeat-one restarts also begin a fresh threshold, so each completed replay can earn its own listening count after 20 seconds.
+- Pausing and resuming preserves elapsed listening time; seeking does not count toward the threshold.
+- Use elapsed playback time rather than audio timeupdate position deltas, avoiding under-counting when browser update events are spaced farther apart.
+- No database schema, IndexedDB identity, library records, or stored music data changes.
+- Service-worker cache version updated to 0.4.7.
